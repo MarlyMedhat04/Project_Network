@@ -1,0 +1,14 @@
+E:\Projects\Programming\Socket Programming\FinalProject\Server\Server\bin\Debug\Server.exe.config
+E:\Projects\Programming\Socket Programming\FinalProject\Server\Server\bin\Debug\Server.exe
+E:\Projects\Programming\Socket Programming\FinalProject\Server\Server\bin\Debug\Server.pdb
+E:\Projects\Programming\Socket Programming\FinalProject\Server\Server\obj\Debug\Server.csproj.AssemblyReference.cache
+E:\Projects\Programming\Socket Programming\FinalProject\Server\Server\obj\Debug\Server.csproj.CoreCompileInputs.cache
+E:\Projects\Programming\Socket Programming\FinalProject\Server\Server\obj\Debug\Server.exe
+E:\Projects\Programming\Socket Programming\FinalProject\Server\Server\obj\Debug\Server.pdb
+E:\Projects\Programming\Socket Programming\FinalProject2\Server\Server\bin\Debug\Server.exe.config
+E:\Projects\Programming\Socket Programming\FinalProject2\Server\Server\bin\Debug\Server.exe
+E:\Projects\Programming\Socket Programming\FinalProject2\Server\Server\bin\Debug\Server.pdb
+E:\Projects\Programming\Socket Programming\FinalProject2\Server\Server\obj\Debug\Server.csproj.AssemblyReference.cache
+E:\Projects\Programming\Socket Programming\FinalProject2\Server\Server\obj\Debug\Server.csproj.CoreCompileInputs.cache
+E:\Projects\Programming\Socket Programming\FinalProject2\Server\Server\obj\Debug\Server.exe
+E:\Projects\Programming\Socket Programming\FinalProject2\Server\Server\obj\Debug\Server.pdb
